@@ -235,5 +235,6 @@ print(f.describe())  # Farmer Mariama Kamara - Bo, Southern Province
 - [ ] Group report (Tahoma 10, 1.15 spacing, justified) - OOP report 10-15 pages; database report with intro, back-end design, challenges, physical model, SQL scripts, backend screenshots
 
 GROUP7 BSEM 1102SEM3
-Eng ZeyadMohammedElgabry     905005887                |IDNUMBER|
+Eng ZeyadMohammedElgabry    
+905005887                |IDNUMBER|
 LENNARD BEN KANU             905005868
